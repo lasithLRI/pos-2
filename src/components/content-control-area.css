@@ -1,0 +1,48 @@
+.content-control-area-container{
+    border-right: 1px solid var(--mui-palette-customColors-borderColor);
+    display: grid;
+    grid-template-columns: 1fr 5fr 2fr;
+
+    padding: 2rem 1rem 1rem 1rem;
+}
+
+.side-bar{
+    border: 1px solid var(--mui-palette-customColors-borderColor);
+}
+
+.main-content {
+    border-style: solid;
+    border-color: var(--mui-palette-customColors-borderColor);
+    border-width: 1px 1px 1px 0;
+}
+
+.additional-controls {
+    border-style: solid;
+    border-color: var(--mui-palette-customColors-borderColor);
+    border-width: 1px 1px 1px 0;
+}
+
+
+
+.category-buttons-area{
+    height: 100%;
+    display: grid;
+    grid-template-rows: repeat(10,1fr);
+}
+
+
+.items-grid{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(6,1fr);
+    padding: 1rem;
+    height: 100%;
+}
+
+.controls-area{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    padding: 1rem;
+    height: 100%;
+}

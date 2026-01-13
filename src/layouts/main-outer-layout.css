@@ -1,0 +1,6 @@
+.main-outer-layout{
+    width: 100%;
+    height: 100dvh;
+    display: grid;
+    grid-template-rows: 3.5rem minmax(0, 1fr) 3rem;
+}
